@@ -1,4 +1,6 @@
 # Introduction
+For the first time in a while and I was like I don't know what to do with it but I don't know what to do with it but I don't know what to do with it but I 
+Udu ysjvcuxdtdju
 
 Shizuku can help normal apps uses system APIs directly with adb/root privileges with a Java process started with app_process.
 
